@@ -6,7 +6,7 @@
 **Core gameplay (real-time multiplayer arena)**
 
 * Browser-based client (no install) with responsive ship movement and moment-to-moment gameplay.
-* Real-time multiplayer matches running on an **authoritative server** (server owns truth; clients render + send input).
+* Real-time multiplayer matches running on an authoritative server.
 
 **Account + persistence**
 
