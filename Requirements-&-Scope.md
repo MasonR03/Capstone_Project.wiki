@@ -69,17 +69,6 @@
 
 * Works on modern desktop browsers (at minimum Chrome + Firefox) at common desktop/laptop resolutions.
 
-> Note: Exact “target players per match” and minimum client hardware are historically underspecified—until locked, we treat these as tuning constraints and test progressively with playtests + multi-client simulation.
-
----
-
-## Detailed Feature Notes (Condensed Specs)
-
-* **Auth:** Sign up / login / session handling integrated with gameplay and progression.
-* **Persistence model:** Separate “fast game state” (movement/projectiles) from “long-lived data” (users, ships/builds, upgrades, progression).
-* **Combat:** Authoritative hit/damage; client shows effects/feedback; server resolves truth.
-* **Progression:** Clear upgrade UI + persistent saved loadout/build.
-
 ---
 
 ## Key Risks & Mitigations
