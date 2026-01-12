@@ -1,7 +1,5 @@
 # Requirements & Scope (Orbitfall)
 
-This page condenses the **core requirements**, **in-scope features**, **success metrics**, and **project risks** for Orbitfall. It’s intended to keep the term plan feasible and to ensure testing maps directly to what we claim we’re building.
-
 ---
 
 ## Product Scope
