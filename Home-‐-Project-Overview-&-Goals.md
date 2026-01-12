@@ -25,12 +25,10 @@ A lot of web-based 2D arcade games are great for short bursts, but often become 
 ## Who Benefits
 
 **Target users**
-
 * Players who enjoy casual, fast-paced web games like *slither.io*, *agar.io*, or *tagpro* and want a more skill + upgrade-focused experience. 
 * Students taking quick breaks, people on lunch breaks, and anyone wanting low-friction competitive gameplay in a browser. 
 
 **Stakeholders**
-
 * The Orbitfall development team (implementation + delivery of MVP/Alpha). 
 * Course instructors/graders evaluating completeness, stability, and demo readiness. 
 
@@ -66,9 +64,6 @@ A grader (or new player) should be able to:
 * Encounter environmental hazards (ex: obstacles/asteroids) that impact gameplay.
 * Arena is dynamic enough that fights aren’t purely “player vs player in empty space.” 
 
-**Match Structure**
-
-* Supports a **free-for-all** flow (not locked to teams). 
 
 **Deployment / Stability**
 
