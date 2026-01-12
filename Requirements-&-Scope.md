@@ -41,7 +41,7 @@
 
 ---
 
-## Key User Stories (Testing Anchors)
+## Key User Stories
 
 * **Account + Persistence:** As a player, I want to **log in** and have my progress/build saved so I can return later without losing upgrades.
 * **Upgradeable Build System:** As a player, I want to **earn points/XP and apply upgrades** so my ship feels meaningfully customizable.
@@ -50,7 +50,7 @@
 
 ---
 
-## Non-Functional Requirements & Success Metrics (Term Targets)
+## Non-Functional Requirements & Success Metrics
 
 **Responsiveness**
 
