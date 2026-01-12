@@ -97,5 +97,6 @@
 
 ---
 
-**Last Updated:** Winter 2026 – CS 462 Capstone Team Orbitfall
+**Last Updated:** 1-11-26 Winter 2026 – CS 462 Capstone Team Orbitfall
+
 **Maintainers:** Mason Rauschkolb, Xylia Rippy, Kevin Olson, Adrian Lafita
