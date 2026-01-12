@@ -4,7 +4,7 @@
 
 * **Primary Communication:** Discord for daily coordination and progress updates.
 
-* **Task Management:** GitHub Projects Kanban board for sprint tracking ([[link](https://github.com/users/MasonR03/projects/1)].
+* **Task Management:** GitHub Projects Kanban board for sprint tracking (https://github.com/users/MasonR03/projects/1).
 * **Code & Documentation:** All commits must include concise summaries and relevant comments.
 
 * **Availability:** Members should post notice in Discord when unavailable for >24 hours.
