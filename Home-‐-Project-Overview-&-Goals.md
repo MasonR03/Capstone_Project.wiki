@@ -1,22 +1,24 @@
 Welcome to the Orbitfall Project wiki!
 
-Use the pages to the right to view different aspects of the project.
+Use the pages to the right to view different aspects of the project!
 
-# Project Overview & Goals (Orbitfall)
+# Project Overview & Goals
 
 ## Summary
 
-**Orbitfall** is a browser-based, real-time **multiplayer 2D space arena game** that combines quick, arcade-style movement and combat with **meaningful progression (levels/upgrades)** and **environmental threats/rewards**. The goal is a “pick up and play” experience (no install) that still has enough depth to keep players coming back.  
+**Orbitfall** is a browser-based, real-time multiplayer 2D space arena game that combines quick, arcade-style movement and combat with meaningful progression (levels/upgrades) and environmental threats/rewards. The goal is a “pick up and play” experience (no install) that still has enough depth to keep players coming back.  
 
-**Live:** [https://orbitfall.space/](https://orbitfall.space) 
-**Task Board:** [https://github.com/users/MasonR03/projects/1](https://github.com/users/MasonR03/projects/1) 
+**Live:** [https://orbitfall.space/](https://orbitfall.space)
+ 
+**Task Board:** [https://github.com/users/MasonR03/projects/1](https://github.com/users/MasonR03/projects/1)
+ 
 **Wiki:** [https://github.com/MasonR03/Capstone_Project/wiki](https://github.com/MasonR03/Capstone_Project/wiki) 
 
 ---
 
 ## The Problem We’re Solving
 
-A lot of web-based 2D arcade games are great for short bursts, but often become repetitive once players learn the basics. Many titles prioritize fast action while lacking **strategic depth**, **progression that matters**, and **variety in encounters**, which hurts long-term engagement and replayability. Orbitfall aims to close that gap by pairing fast-paced gameplay with upgrades and environmental interactions that create more interesting decisions and less predictable fights.  
+A lot of web-based 2D arcade games are great for short bursts, but often become repetitive once players learn the basics. Many titles prioritize fast action while lacking strategic depth, progression that matters, and variety in encounters, which hurts long-term engagement and replayability. Orbitfall aims to close that gap by pairing fast-paced gameplay with upgrades and environmental interactions that create more interesting decisions and less predictable fights.  
 
 ---
 
