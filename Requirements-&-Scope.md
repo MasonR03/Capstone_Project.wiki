@@ -52,11 +52,9 @@
 
 ## Non-Functional Requirements & Success Metrics (Term Targets)
 
-These are the “how well it works” requirements we aim to hit for the final demo:
-
 **Responsiveness**
 
-* Inputs feel immediate (no noticeable “stuck” controls).
+* Inputs feel immediate
 * Movement/combat remains playable under normal campus/home internet conditions.
 
 **Reliability**
@@ -120,7 +118,6 @@ These are the “how well it works” requirements we aim to hit for the final d
 
 ## Important Resources
 
-* **Project Overview & Goals:** `[[Project Overview & Goals]]`
 * **Task Board:** [https://github.com/users/MasonR03/projects/1](https://github.com/users/MasonR03/projects/1)
 * **Live Environment:** [https://orbitfall.space/](https://orbitfall.space)
 * **Requirements Document (CS461):** *(https://docs.google.com/document/d/1v_7_oIgI4g3wqpCAAAk596qOb5UItz2iEY1LlTpORbY/edit?usp=sharing)*
