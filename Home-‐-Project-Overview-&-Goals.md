@@ -6,7 +6,7 @@ Use the pages to the right to view different aspects of the project!
 
 ## Summary
 
-**Orbitfall** is a browser-based, real-time multiplayer 2D space arena game that combines quick, arcade-style movement and combat with meaningful progression (levels/upgrades) and environmental threats/rewards. The goal is a “pick up and play” experience (no install) that still has enough depth to keep players coming back.  
+**Orbitfall** is a browser-based, real-time multiplayer 2D space arena game that combines quick, arcade-style movement and combat with meaningful progression and environmental threats/rewards. The goal is a “pick up and play” experience that still has enough depth to keep players coming back.  
 
 **Live:** [https://orbitfall.space/](https://orbitfall.space)
  
