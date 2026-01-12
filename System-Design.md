@@ -6,7 +6,7 @@ Orbitfall is a **networked client–server game**:
 * **Server (Node.js / authoritative):** owns the game simulation (loop/physics/collisions), matchmaking, combat resolution, and progression calculation.
 * **Auth (SuperTokens):** signup/login/sessions; server validates session + maps auth identity to internal DB user.
 * **Persistence (PostgreSQL / RDS via Prisma):** stores user accounts, ship/build data, upgrades, and long-term progression.
-* **Deployment:** Docker on AWS EC2 behind **Nginx** (TLS + reverse proxy), CI/CD via **GitHub Actions** (self-hosted runner), monitoring via **CloudWatch**.
+* **Deployment:** Docker on AWS EC2 behind **Nginx** (TLS + reverse proxy), CI/CD via **GitHub Actions** (self-hosted runner)
 
 ## How Components Talk
 
@@ -37,4 +37,5 @@ Orbitfall is a **networked client–server game**:
 * **Single “live” deployment target:** production runs on AWS EC2 (containerized), with a consistent CI/CD pipeline and migrations.
 * **Modern desktop browsers:** the MVP targets common modern browsers (Chrome/Firefox); mobile is not the primary requirement.
 
+<img width="509" height="787" alt="Screenshot 2026-01-11 171250" src="https://github.com/user-attachments/assets/7bea0c83-69e5-47d6-8820-a63464b3e92c" />
 
