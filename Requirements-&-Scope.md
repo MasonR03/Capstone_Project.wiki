@@ -1,6 +1,3 @@
-# Requirements & Scope (Orbitfall)
-
----
 
 ## Product Scope
 
