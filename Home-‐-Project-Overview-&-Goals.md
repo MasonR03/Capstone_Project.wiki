@@ -22,7 +22,7 @@ A lot of web-based 2D arcade games are great for short bursts, but often become 
 
 ---
 
-## Who Benefits (Target Users / Stakeholders)
+## Who Benefits
 
 **Target users**
 
@@ -40,7 +40,7 @@ A lot of web-based 2D arcade games are great for short bursts, but often become 
 
 For Winter term, success means Orbitfall delivers an end-to-end, playable loop with **persistence + progression + PvP**, plus enough stability/polish for a clean demo. 
 
-### Demo Checklist (MVP/Alpha)
+### Demo Checklist-MVP
 
 A grader (or new player) should be able to:
 
@@ -55,13 +55,13 @@ A grader (or new player) should be able to:
 * Earn points/XP from gameplay (ex: collecting stars and/or other objectives).  
 * Level up and apply upgrades through an in-game UI (clear feedback that upgrades changed the ship). 
 
-**PvP Combat (Competitive Core)**
+**PvP Combat**
 
 * Engage another player using weapons (shooting + hit detection).
 * Take and deal damage (including shields/defensive mechanics if enabled).
 * Combat feels “fair enough” for a demo (no obvious desync/latency issues dominating play). 
 
-**PvE / Environment (Arena Variety)**
+**PvE / Environment**
 
 * Encounter environmental hazards (ex: obstacles/asteroids) that impact gameplay.
 * Arena is dynamic enough that fights aren’t purely “player vs player in empty space.” 
