@@ -3,10 +3,13 @@
 ## Public Information
 - **Public IP:** `44.227.36.210`  
 - **Current Server Address:** https://orbitfall.space/
-
+- **Dev IP:** 54.187.208.71
+- **Dev Link:** http://54.187.208.71/
 ---
 
 ## Connecting to the EC2 Instance
+
+Note: Both production and dev use the same private key.
 
 1. Open **PuTTY**.
 2. Load your **private key (.ppk)** from the google drive folder.
