@@ -43,6 +43,7 @@ cd /home/ec2-user/actions-runner/
 ### 2. Verify Docker container status
 ```bash
 sudo docker ps
+```
 
 # AWS Management Console Information
 ### Logging into the management console
