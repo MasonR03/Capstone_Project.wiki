@@ -43,3 +43,13 @@ cd /home/ec2-user/actions-runner/
 ### 2. Verify Docker container status
 ```bash
 sudo docker ps
+
+
+# AWS Management Console Information
+### Logging into the management console
+Login to the console using this link: https://signin.aws.amazon.com/
+
+Login as IAM user with account alias `orbitfall`
+
+If you have been granted access, your username is your OSU email. Contact Mason for password help.
+
