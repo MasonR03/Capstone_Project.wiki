@@ -41,13 +41,13 @@ Orbitfall is a **networked client–server game**:
 
 ## UMLs
 ### Overview
-<img alt="image" src="https://github.com/user-attachments/assets/2b369c0f-c1d4-411f-99f1-4335ab964113" />
+[<img alt="image" src="https://github.com/user-attachments/assets/2b369c0f-c1d4-411f-99f1-4335ab964113" />](https://github.com/user-attachments/assets/2b369c0f-c1d4-411f-99f1-4335ab964113)
 
 ### Server
 
 [<img width="1139" height="734" alt="image" src="https://github.com/user-attachments/assets/f5a93783-b2c7-48bf-81d9-73c4b4e939f2" />](https://github.com/user-attachments/assets/f5a93783-b2c7-48bf-81d9-73c4b4e939f2)
 
 ### Client
-<img width="821" height="902" alt="image" src="https://github.com/user-attachments/assets/8cc2e01a-f05a-4fb4-9cc8-36ad701dbe22" />
+[<img alt="image" src="https://github.com/user-attachments/assets/8cc2e01a-f05a-4fb4-9cc8-36ad701dbe22" />](https://github.com/user-attachments/assets/8cc2e01a-f05a-4fb4-9cc8-36ad701dbe22)
 
 
