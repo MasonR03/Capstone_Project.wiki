@@ -16,6 +16,7 @@ Go to the live project site:
 https://orbitfall.space/
 Step 3:
 Wait for the homepage or game screen to load.
+<img width="468" height="387" alt="image" src="https://github.com/user-attachments/assets/6d0ae711-670b-4051-a223-a520dfaa98aa" />
 
  Figure 1. Orbitfall landing page or initial game screen.
 
@@ -26,6 +27,7 @@ Step 2:
 Enter your account information and sign in.
 Step 3:
 Wait for the game session to load. Select your desired ship type, and you will be placed into a live session. 
+<img width="468" height="399" alt="image" src="https://github.com/user-attachments/assets/68f6b9af-773e-4d67-8b2c-b4e9be1d45f7" />
 
  Figure 2. Upon signing in, the user is met with the ship selection screen.
 
@@ -51,6 +53,7 @@ The HUD provides important information to the player during gameplay. This inclu
 - Debug information (player position, speed, ping, list of connected players)
 - Player stat information (Username, last-seen timestamps, etc.)
 - Upgrade prompts (work in progress)
+<img width="468" height="257" alt="image" src="https://github.com/user-attachments/assets/f36e5770-4c8f-41c1-97c6-4445c0e4aacf" />
 
  Figure 3. In-game HUD showing HP, XP, minimap, and player view.
 
