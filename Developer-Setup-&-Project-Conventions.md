@@ -3,6 +3,7 @@
 1. Prerequisites
   - Node.js 14+
   - npm (bundled with Node.js)
+  - Docker Desktop
 
 2. Install dependencies
 
